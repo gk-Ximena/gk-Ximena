@@ -2,7 +2,7 @@
 
 Front-end developer and UI designer based in Port Coquitlam, BC. I design interfaces in Figma and build them with React, TypeScript and Rust. Recent Computer Studies graduate from Langara College (Dean's Honour Roll), open to junior front-end and designer-engineer roles.
 
-**Portfolio:** [gk-ximena-alvarez.ximenalvarezmontoya.workers.dev](https://gk-ximena-alvarez.ximenalvarezmontoya.workers.dev/)
+**Portfolio:** [gk-ximenalvarez.com](https://gk-ximenalvarez.com/)
 
 ## Featured projects
 
@@ -23,5 +23,5 @@ Front-end developer and UI designer based in Port Coquitlam, BC. I design interf
 
 ## Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/ximena-alvarez-01b691225/) · [Email](mailto:ximenalvarezmontoya@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/ximena-alvarez-01b691225/)
 
